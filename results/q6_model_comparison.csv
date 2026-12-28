@@ -1,0 +1,12 @@
+,model,covariates,RMSE,MAE
+5,Prophet,no,2.489,1.874
+2,ARIMA,no,2.759,2.181
+4,"ARIMA errors, QB only",yes,3.005,2.475
+3,ARIMA errors,yes,3.138,2.666
+6,Prophet,yes,3.275,2.458
+10,ARIMA + XGBoost,yes,3.747,2.972
+9,ARIMA + XGBoost,no,4.155,3.543
+8,Random forest,yes,4.302,3.775
+7,Random forest,no,4.535,4.022
+1,ETS,no,4.799,4.293
+0,Naive,no,6.176,5.792

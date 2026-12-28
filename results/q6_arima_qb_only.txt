@@ -1,0 +1,2 @@
+AICc: 880.12, qb_change coef: -3.68
+QB changes in the 2026 test games: 0

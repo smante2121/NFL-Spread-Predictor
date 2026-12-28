@@ -1,0 +1,3 @@
+,model,order,AICc
+0,ARIMA errors + covariates,"(1, 0, 1)",881.93
+1,"ARIMA, no covariates","(1, 0, 1)",892.87

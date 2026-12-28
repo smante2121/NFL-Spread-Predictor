@@ -1,0 +1,8 @@
+,spec,AICc
+0,all covariates,881.93
+1,+ ats_lag2,884.7
+2,+ net_epa_lag2,880.89
+3,drop qb_change,892.81
+4,drop season_start,879.58
+5,qb_change only,880.12
+6,no covariates,892.87

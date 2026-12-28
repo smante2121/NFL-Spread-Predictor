@@ -1,0 +1,4 @@
+,team,order,ats_lag1,ats_lag1 p,qb_change,qb_change p,RMSE with covariates,RMSE no covariates,RMSE naive
+0,LA,"(1, 0, 1)",0.06,0.188,-3.368,0.0,3.138,2.759,6.176
+1,KC,"(0, 1, 1)",-0.019,0.676,-5.986,0.0,2.643,2.304,4.581
+2,JAX,"(3, 0, 1)",0.019,0.549,-0.143,0.868,5.36,4.857,3.122

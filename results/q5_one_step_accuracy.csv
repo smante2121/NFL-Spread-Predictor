@@ -1,0 +1,4 @@
+,model,RMSE,MAE
+0,ARIMA errors + covariates (one step),2.477,1.991
+1,"ARIMA, no covariates (one step)",2.531,2.003
+2,Naive (last game's rating),3.005,2.583

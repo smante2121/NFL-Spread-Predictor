@@ -1,0 +1,30 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                 rating   R-squared:                       0.276
+Model:                            OLS   Adj. R-squared:                  0.248
+Method:                 Least Squares   F-statistic:                     9.904
+Date:                Sat, 12 Dec 2026   Prob (F-statistic):           3.00e-09
+Time:                        17:38:16   Log-Likelihood:                -471.19
+No. Observations:                 163   AIC:                             956.4
+Df Residuals:                     156   BIC:                             978.0
+Df Model:                           6                                         
+Covariance Type:            nonrobust                                         
+================================================================================
+                   coef    std err          t      P>|t|      [0.025      0.975]
+--------------------------------------------------------------------------------
+Intercept        0.5252      1.456      0.361      0.719      -2.351       3.401
+t                0.0083      0.008      1.102      0.272      -0.007       0.023
+ats_lag1        -0.1780      0.050     -3.577      0.000      -0.276      -0.080
+net_epa_lag1    13.4557      2.675      5.030      0.000       8.172      18.740
+qb_change       -5.2334      1.256     -4.166      0.000      -7.715      -2.752
+season_start     2.1459      1.647      1.303      0.194      -1.107       5.399
+rest             0.1889      0.171      1.107      0.270      -0.148       0.526
+==============================================================================
+Omnibus:                        2.797   Durbin-Watson:                   1.316
+Prob(Omnibus):                  0.247   Jarque-Bera (JB):                2.009
+Skew:                          -0.079   Prob(JB):                        0.366
+Kurtosis:                       2.480   Cond. No.                         731.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
